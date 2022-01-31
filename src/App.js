@@ -16,6 +16,10 @@ import Page15 from './pages/Page15'
 import Plans from './pages/Plans'
 import AppConfiguration from './pages/AppConfiguration'
 import ApiKeys from './pages/ApiKeys'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -43,7 +47,7 @@ function App() {
 }
 
 export default App
-
+;
 {
 	/* <Route path="/credits-left" element={<CreditsLeftCard />} /> 
 <Route path="/settings-menu" element={<SettingsMenu />} />  */
